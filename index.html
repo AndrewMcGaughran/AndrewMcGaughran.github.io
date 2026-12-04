@@ -2,6 +2,7 @@
 <head>
 <title>Andrew McGaughran | Portfolio</title>
 <link rel="icon" type="image/png" href="favicon-correct.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <style>
 body {
     background: #F5F1E8;
@@ -29,28 +30,58 @@ h2 {
 h3 {
     font-size: 12px;
 }
+@media screen and (max-width: 700px) {
+    img {
+        width: 100%;
+        max-width: 300px;
+    }
+}
+
+.dark {
+    background: #1F1A17;
+    color: #EADCC7;
+}
+
+.dark #content {
+    background: #302722;
+}
 </style>
 </head>    
 <body>
+    <button onclick="toggleDarkMode()">
+Dark Mode
+</button>
     <div id="content">
         <h1>Andrew McGaughran</h1>
-        <h2>Sophmore in Greenville, South Carolina</h2>
+        <h2>Sophomore in Greenville, South Carolina</h2><img src="Andrew.jpg" alt="Andrew McGaughran" width="250">
         
-         <p>I am a Sophmore at Bob Jones University studying political science with a minor in 
+         <p>I am a Sophomore at Bob Jones University studying political science with a minor in 
             professional writing. I am self employed as a landscaper.</p>
          <p>
             I am a member of Second Presbyterian Church. My favorite website is  
-            <a href="https://sandspiel.club/">here</a>, and you can email me  
+            <a href="https://sandspiel.club/">Sandspiel</a>. You can also visit <a href="https://github.com/AndrewMcGaughran">my GitHub</a> and you can email me  
             <a href="mailto:amcga264@students.bju.edu">here</a>.
          </p> 
          <p>
             I enjoy listening to music, playing guitar, and having deep conversations.
          </p>
+        <p>I have several hobbies. I love to write, read, and pick up new tricks here and there.
+            I have been shooting since I was a boy and I was even on the Hurricanes Marksmanship team.
+            Here's a poem I wrote. I hope it makes you laugh: 
+            In the trees lived a man named Pie. 
+            The man swore on his life he could fly.
+            So he said with a sniff,
+            As he jumped off a cliff,
+            “This is stupid I’m going to die."
+</p>
         <h3>EDUCATION</h3>
         Political Science<br />
         Bob Jones University<br />
-        Example image:
-        <img src="https://cs.bju.edu/media/bju-math-division/bju-computer-science/site-assets/images/cs-logo-main.png" />
     </div>
+    <script>
+function toggleDarkMode() {
+    document.body.classList.toggle("dark");
+}
+</script>
 </body>
 </html>
